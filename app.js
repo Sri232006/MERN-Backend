@@ -24,7 +24,6 @@ const app = express();
 
 // Trust first proxy hop (e.g. Vite dev server, Nginx, Heroku, Cloudflare)
 app.set("trust proxy", 1);
-
 // ── Security ───────────────────────────────────────────────────────────────
 app.use(helmet());
 

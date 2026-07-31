@@ -1,5 +1,5 @@
 const crypto = require("crypto");
-const User = require("../models/user");
+const User = require("../models/User");
 const asyncHandler = require("../utils/asyncHandler");
 const { successResponse } = require("../utils/apiResponse");
 const { signToken, sendTokenCookie } = require("../utils/jwtHelper");
